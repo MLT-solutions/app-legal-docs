@@ -1,6 +1,6 @@
 # Privacy Policy — PaperClerk
 
-**Effective Date:** November 28, 2026
+**Effective Date:** November 29, 2026
 
 **Developer:** MLOGICTECH (Modern Logic Tech Solutions)
 
@@ -17,6 +17,10 @@ extraction run on your device. PaperClerk does not send your library to a
 MLOGICTECH-operated server. If you turn on a sync option, PaperClerk transfers the
 records and files needed for that option to the cloud account or network folder you
 choose. Those copies are stored and governed by the provider you selected.
+
+An optional on-device AI model can be downloaded on iOS, iPadOS, Android, and
+Windows. Downloading it contacts the host named in section 3; reading your
+documents with it does not need the internet.
 
 PaperClerk does not require a PaperClerk account. Signing in to Google or Microsoft
 is only needed when you choose a provider that uses that account for sync.
@@ -100,6 +104,37 @@ deleted. A deletion made in a synced library is propagated as supported by the
 provider and connected devices; provider retention or backups may keep a copy.
 
 ## 3. Other network requests
+
+### Optional on-device AI model download
+
+PaperClerk can use a small open model, Qwen3 0.6B (published by Alibaba Cloud's
+Qwen team under the Apache License 2.0), to read documents on your device. It is
+not included in the app and is downloaded only when you choose to download it.
+
+| Platform | What is downloaded | Downloaded from |
+|---|---|---|
+| iOS and iPadOS | The model file, about 475 MiB | Hugging Face (huggingface.co) |
+| Android | The model file, about 475 MiB | Hugging Face (huggingface.co) |
+| Windows | The model file, about 500 MiB, and the llama.cpp engine that runs it | The Ollama model registry (registry.ollama.ai) and GitHub (github.com) |
+| macOS | Nothing; PaperClerk for macOS does not download a model | Not applicable |
+
+The download request does not contain your documents, extracted text, filing
+data, or account details. As with any web request, the host and its delivery
+network receive standard connection information, such as your IP address and
+basic device, operating system, or app identifiers, and handle it under their own
+terms and privacy policies:
+[Hugging Face](https://huggingface.co/privacy),
+[Ollama](https://ollama.com/privacy), and
+[GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+
+PaperClerk checks the downloaded files against a fixed checksum before using them.
+After that, the model runs on your device without an internet connection. You can
+remove it in PaperClerk's settings at any time.
+
+Some devices also offer a model provided by the platform itself: Apple
+Intelligence, managed by Apple, or Gemini Nano on some Android devices, downloaded
+and managed by Android through Google. Their downloads and settings are governed
+by Apple's or Google's terms.
 
 ### Currency conversion
 
