@@ -27,7 +27,7 @@ SmartDecrypt helps you unlock password-protected PDFs and archives without hunti
 
 Save a pattern once — such as a bank statement or invoice filename format — and SmartDecrypt matches future files automatically and decrypts them instantly, no prompts needed.
 
-Available as a **universal purchase** for both iPhone/iPad and Mac. Buy once, use on all your Apple devices with the same Apple ID.
+Available as a **universal purchase** for both iPhone/iPad and Mac. SmartDecrypt Pro works on all your Apple devices with the same Apple Account.
 
 ---
 
@@ -81,7 +81,7 @@ Define a pattern once based on a filename prefix, suffix, or keyword. SmartDecry
 
 ### iPhone, iPad & Mac
 
-Start for free with single-file unlocking, then activate a **7-day free trial** to experience full Pro features before purchasing.
+Start for free with single-file unlocking. **SmartDecrypt Pro** is available monthly (USD 1.99), annually (USD 9.99), or as a one-time lifetime purchase (USD 24.99). Eligible new subscribers get a **7-day free trial**. Subscriptions renew automatically until canceled. US prices shown; prices vary by region.
 
 | | Free | Pro |
 |---|:---:|:---:|
@@ -105,7 +105,7 @@ The PC app automatically starts a **30-day full Pro trial** — no free-mode res
 | Automatic password cycling | ✓ | ✓ |
 | Right-click context menu | ✓ | ✓ |
 
-**SmartDecrypt Pro** is a one-time purchase of **USD 9.99** — no subscription, no recurring fees. Universal across iOS and macOS with the same Apple ID.
+On Windows, **SmartDecrypt Pro** is a one-time purchase of **USD 9.99** — no subscription, no recurring fees.
 
 ---
 

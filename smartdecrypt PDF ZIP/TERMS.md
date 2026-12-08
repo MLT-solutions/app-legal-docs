@@ -1,6 +1,6 @@
 # End User License Agreement (EULA) — SmartDecrypt PDF ZIP
 
-**Last Updated:** 2026-04-27
+**Last Updated:** 2026-12-09
 **Developer / Licensor:** MLOGICTECH
 **Contact:** support@mlogictech.com
 **App Website:** https://mlt-solutions.github.io/app-legal-docs/smartdecrypt%20PDF%20ZIP
@@ -14,10 +14,29 @@ https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 Apple is not a party to this agreement and bears no responsibility for the application or its content.
 
-**iOS & macOS — Free Tier and Premium Upgrade:**
-The iOS and macOS versions are free to download. A **Premium upgrade (USD 9.99, one-time)** is available via in-app purchase, unlocking batch decryption and auto-cycle password features. The upgrade is a **non-consumable purchase**. A **7-day free trial** of Premium is available through Apple StoreKit. Trial and purchase status are synced across your Apple devices through your Apple ID.
+### iOS & macOS — Free Tier and SmartDecrypt Pro
 
-The sections below apply primarily to the **Windows version** sold directly.
+The iOS and macOS versions are free to download. **SmartDecrypt Pro** adds batch file loading and automatic password cycling, and is available as an in-app purchase:
+
+| Plan | Type | US price |
+|------|------|----------|
+| SmartDecrypt Pro Monthly | Auto-renewable subscription, 1 month | USD 1.99 per month |
+| SmartDecrypt Pro Annual | Auto-renewable subscription, 1 year | USD 9.99 per year |
+| SmartDecrypt Premium (lifetime) | One-time, non-consumable purchase | USD 24.99 |
+
+Prices vary by country or region. The price shown in the app before you confirm is the price that applies.
+
+- **Free trial:** eligible new subscribers receive a 7-day free trial. The subscription then renews at the price shown unless you cancel at least 24 hours before the trial ends.
+- **Payment:** payment is charged to your Apple Account when you confirm the purchase, or at the end of a free trial.
+- **Auto-renewal:** subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.
+- **Cancelling:** manage or cancel subscriptions in your Apple Account settings. Deleting the app does not cancel a subscription.
+- **Changing plans:** any unused part of a free trial may be forfeited when you buy another plan. Buying the lifetime plan does **not** cancel an existing subscription or trial, so cancel it separately to avoid further charges.
+- **Earlier purchases:** if you previously bought the one-time Premium upgrade, it continues to give you SmartDecrypt Pro.
+- **Refunds:** Apple handles refunds for App Store purchases. You can request one at https://reportaproblem.apple.com/
+
+Purchases are available on your iPhone, iPad, and Mac when signed in to the same Apple Account.
+
+Sections 2, 3, 12, and 13 below apply only to the **Windows version** sold directly.
 
 ---
 
@@ -27,7 +46,7 @@ By downloading, installing, or using SmartDecrypt PDF ZIP, you agree to these te
 
 ---
 
-## 2. License Grant
+## 2. License Grant (Windows)
 
 Subject to your compliance with these Terms, MLOGICTECH grants you a **personal, non-exclusive, non-transferable, revocable license** to install and use SmartDecrypt PDF ZIP on Windows devices you own or control, for your personal or internal business use.
 
@@ -140,13 +159,13 @@ You agree to indemnify, defend, and hold harmless MLOGICTECH and its officers, d
 
 ---
 
-## 12. Updates
+## 12. Updates (Windows)
 
 MLOGICTECH may release updates to the application from time to time. Updates may add features, fix bugs, or modify existing functionality. Your purchased licence entitles you to all future updates of the same major version at no additional cost.
 
 ---
 
-## 13. Termination
+## 13. Termination (Windows)
 
 **13.1 Your Right to Terminate**
 You may stop using the application at any time by uninstalling it from your Windows device.
@@ -179,7 +198,7 @@ If any provision of these Terms is found to be invalid or unenforceable, the rem
 
 ## 17. Entire Agreement
 
-These Terms, together with our Privacy Policy, constitute the entire agreement between you and MLOGICTECH regarding the Windows version of SmartDecrypt PDF ZIP.
+These Terms, together with our Privacy Policy, constitute the entire agreement between you and MLOGICTECH regarding the Windows version of SmartDecrypt PDF ZIP. For App Store copies, the Apple EULA prevails over these Terms where they conflict.
 
 ---
 
